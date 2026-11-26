@@ -1,0 +1,8 @@
+<Project>
+  <!--
+  The Sentry package applies these itself, but a project reference doesn't. They are imported here
+  rather than in the project file, so that they see the RuntimeIdentifier inferred for Native AOT.
+  -->
+  <Import Project="$(SentryDotnet)\src\Sentry\buildTransitive\Sentry.targets" />
+  <Import Project="$(SentryDotnet)\src\Sentry\Platforms\Native\buildTransitive\Sentry.Native.targets" />
+</Project>
